@@ -59,7 +59,7 @@ python ~/v-link/V-Link.py --h (This flag shows all available options)
 When you want to install V-Link in the development environment, it's just as simple. I recommend first using the installer mentioned above to setup the Pi. Afterwards you can run the following commands:
 
 ```
-git clone https://github.com/lrymnd/v-link.git
+git clone https://github.com/BoostedMoose/v-link.git
 cd v-link
 python -m venv venv
 source /home/$USER/v-link/venv/bin/activate

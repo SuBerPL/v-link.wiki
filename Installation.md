@@ -9,7 +9,7 @@ On this page you find the instructions on how to install the App. Both for End-U
 Installing V-Link is straightforward. All you need to do is download the Install.sh from the current release and execute it. Simply run the following commands in a terminal:
 
 ```
-wget "https://github.com/LRYMND/v-link/releases/download/v2.2.1/Install.sh"
+wget "https://github.com/BoostedMoose/v-link/releases/download/v3.0.1/Install.sh"
 sudo chmod +x Install.sh
 sudo ./Install.sh
 ```
